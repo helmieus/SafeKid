@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SafeKid</string>
+    <string name="accessibility_service_description">SafeKid Accessibility Service monitors keystrokes for parental control and protection.</string>
+</resources>

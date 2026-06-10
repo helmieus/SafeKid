@@ -1,0 +1,15 @@
+{
+  "name": "safekid-bot",
+  "version": "1.0.0",
+  "description": "Companion Discord Bot and Express Server for SafeKid Parental Control",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "lowdb": "^1.0.0"
+  }
+}
